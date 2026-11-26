@@ -1,84 +1,74 @@
-<h1 align="center">CND 💻</h1>
-<p align="center"><b><code>IT Student (2nd year of Cybersecurity Engineering)</code></b></p>
+# Hi, I'm Benjamin 👋
 
+**Cybersecurity engineering apprentice** · Security engineering · France 🇫🇷
 
-I'm a 21-year-old computer science student. I'm currently working on a variety of projects, both school-related and personal, mainly in the fields of cybersecurity and programming. I try to enrich my knowledge every day.
-
----
-
-<h2 align="center">🎓 My Cybersecurity Certifications</h2>
-
-<div align="center">
-  <table style="width:100%; table-layout:fixed;">
-    <colgroup>
-      <col style="width:16.66%">
-      <col style="width:16.66%">
-      <col style="width:16.66%">
-    </colgroup>
-    <tr>
-      <td align="center">
-        <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-BCYDK6ZNW0.pdf">
-          <img src="https://github.com/user-attachments/assets/fa7e920d-2b1f-420b-8372-14bfac128e92" alt="THM Cybersecurity 101" style="width:120px; max-width:100%; height:auto;" />
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-BCYDK6ZNW0.pdf">
-          <img src="https://github.com/user-attachments/assets/fa7e920d-2b1f-420b-8372-14bfac128e92" alt="THM Pre Security" style="width:120px; max-width:100%; height:auto;" />
-        </a>
-      </td>
-      <td align="center">
-        <a href="https://www.credly.com/badges/1381d01a-df15-4792-b684-ed13abf07da2/public_url">
-          <img src="https://github.com/user-attachments/assets/51ad2e76-c7d8-49be-9bf1-d239fbdf0a3b" alt="IBM Cybersecurity Fundamentals" style="width:120px; max-width:100%; height:auto;" />
-        </a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" valign="top">
-        🗓️ Nov 2024 <br/>
-        🔗 <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-BCYDK6ZNW0.pdf">Credential</a><br/>
-        <p>TryHackMe Cybersecurity 101</p>
-      </td>
-      <td align="center" valign="top">
-        🗓️ Oct 2024 <br/>
-        🔗 <a href="https://tryhackme-certificates.s3-eu-west-1.amazonaws.com/THM-BCYDK6ZNW0.pdf">Credential</a><br/>
-        <p>TryHackMe Pre Security</p>
-      </td>
-      <td align="center" valign="top">
-        🗓️ Nov 2023 <br/>
-        🔗 <a href="https://www.credly.com/badges/1381d01a-df15-4792-b684-ed13abf07da2/public_url">Credential</a><br/>
-        <p>IBM Cybersecurity Fundamentals</p>
-      </td>
-    </tr>
-  </table>
-</div>
+I like designing security, not just watching it, choosing the right solution, deploying it, then attacking it to see if it holds.
 
 ---
 
-## 🛡️ Cybersecurity Journey
-<div align="center">
-  <img src="https://tryhackme-badges.s3.amazonaws.com/cnd.png" />
-</div>
+## 🏢 What I do at work
+
+**Security apprentice — mutualized IT department (local government, ~900 users, 30+ sites)**
+
+**🏗️ Architecture & security projects**
+- Leading the managed SOC / EDR project: wrote the requirements specification (24/7 coverage, sovereign hosting, 15-criteria compliance matrix), compared three providers, and presented the business case to executives and elected officials
+- Securing the internet-facing email platform against phishing and account takeover
+- Deployed infrastructure monitoring and dashboards
+
+**🔎 Detection & automation**
+- Built an alerting pipeline in n8n on mail server logs: logins from abroad, suspicious mailbox changes (forwarding rules, identity, signature), enriched with user info through the admin API and IP geolocation, no commercial tool, built from scratch
+- Automated credential rotation for network devices with Ansible
+- Handling security incidents: triage, containment, post-incident improvements
+
+**🎣 Awareness & governance**
+- Running phishing simulation campaigns, with personalized follow-up for users who fell for the simulation
+- Tracking completion of mandatory security training for all staff
+- Monthly security report for senior management (KPIs + recommendations)
+- Security awareness for elected officials (interactive quiz at a regional elected officials' event)
 
 ---
 
-## 🎒 Skill Set
-<table align="center"><tr><td valign="top" width="25%">
+## 🔬 Featured projects
 
-### Programmation  
-<div align="center">  
-       <img src="https://skillicons.dev/icons?i=python,cpp,html,css,php,arduino,bash&perline=3" /> 
-</div>
-</a>
- </td><td valign="top" width="25%">
-        
-### Cybersecurity
-<div align="center">
-       <img src="https://go-skill-icons.vercel.app/api/icons?i=wireshark" />
-       <img src="https://skills.syvixor.com/api/icons?perline=15&i=splunk" />
-       <img src="https://go-skill-icons.vercel.app/api/icons?i=burpsuite&titles=true" /> 
-       <a href="https://tryhackme.com/p/cnd"><img src="https://go-skill-icons.vercel.app/api/icons?i=tryhackme"/></a>
-       <a href="https://app.hackthebox.com/profile/overview"><img src="https://go-skill-icons.vercel.app/api/icons?i=hackthebox" />
-</div>
-</a>
-</td>
-</tr></table>
+| Project | What it is | Stack |
+|---|---|---|
+| 🏠 [**purple-team-homelab**](https://github.com/CND-cyb/purple-team-homelab) | Self-hosted security lab on a mini-PC: virtualization, segmented network, monitoring | Proxmox · OPNsense |
+
+---
+
+## 🟣 Purple team approach
+
+For each project I try to close the loop:
+
+**Build** → deploy the solution properly (architecture, hardening, docs)
+**Attack** → test it with real techniques (mapped to MITRE ATT&CK)
+**Detect** → check what was seen, write or tune the detection rules
+**Improve** → fix the gaps and document what changed
+
+---
+
+## 📈 Training
+
+<p align="left">
+  <a href="https://tryhackme.com/p/cnd">
+    <img src="https://tryhackme-badges.s3.amazonaws.com/cnd.png" alt="TryHackMe badge" height="80">
+  </a>
+</p>
+
+**Certifications:** TryHackMe Cyber Security 101 (2024) · TryHackMe Pre Security (2024) · IBM Cybersecurity Fundamentals (2023)
+**Currently working toward:** TryHackMe SOC Level 1 path · HTB Sherlocks (DFIR)
+
+---
+
+## 🎯 Right now
+
+- 🔧 Rebuilding my homelab from scratch (v2): segmented network, SIEM, and an attack VLAN to test detections
+- 📝 Publishing my first write-ups
+- 🌍 Looking for an international mobility opportunity (required for my degree)
+
+---
+
+## 📫 Contact
+
+[TryHackMe](https://tryhackme.com/p/cnd)
+[LinkedIn](https://www.linkedin.com/in/benjamin-loth/)
